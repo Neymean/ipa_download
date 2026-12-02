@@ -383,7 +383,7 @@
     "mask": "Почта Mail.ru",
     "category": "other",
     "categoryTitle": "Прочее",
-    "version": "15.92.0-test",
+    "version": "15.92.0",
     "search": "Mail Облако Почта Mail.ru mailcloud",
     "mainIcon": "icon_original/mailcloud.webp",
     "badgeIcon": "icons_masked/mailcloud.webp",
