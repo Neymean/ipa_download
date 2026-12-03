@@ -472,6 +472,9 @@ body.app-not-found .not-found {
 }
 </style>
 
+<link rel="manifest" href="./astrastore.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./pwa/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="AstraStore">
 </head>
 
 <body>
@@ -1512,5 +1515,14 @@ async function loadApps() {
 loadApps();
 </script>
 
+<script>
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./astrastore-sw.js').catch(error => {
+            console.warn('AstraStore offline mode unavailable', error);
+        });
+    });
+}
+</script>
 </body>
 </html>
