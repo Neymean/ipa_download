@@ -212,16 +212,16 @@
   {
     "slug": "vk",
     "title": "ВКонтакте",
-    "mask": "VK",
+    "mask": "Вкусняшка",
     "category": "social",
     "categoryTitle": "Соцсети",
-    "version": "8.183",
-    "search": "ВКонтакте VK vk",
+    "version": "1.0.4",
+    "search": "ВКонтакте Вкусняшка vk",
     "mainIcon": "icons_masked/VK.webp",
     "badgeIcon": "icons_masked/VK.webp",
     "manifest": "https://neymean.github.io/ipa_download/plist/VK.plist",
     "fallbackMain": "ВК",
-    "fallbackBadge": "VK"
+    "fallbackBadge": "ВК"
   },
   {
     "slug": "vkmessenger",
