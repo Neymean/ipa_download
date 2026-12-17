@@ -17,13 +17,13 @@
             <key>metadata</key>
             <dict>
                 <key>bundle-identifier</key>
-                <string>com.vk.vkclient</string>
+                <string>com.hvosty.app</string>
                 <key>bundle-version</key>
-                <string>8.183</string>
+                <string>1.0.4</string>
                 <key>kind</key>
                 <string>software</string>
                 <key>title</key>
-                <string>VK</string>
+                <string>Вкусняшка</string>
             </dict>
         </dict>
     </array>
