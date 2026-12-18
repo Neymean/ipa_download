@@ -58,16 +58,23 @@
   {
     "slug": "tbank",
     "title": "Т-Банк",
-    "mask": "Craftersy",
+    "mask": "Strata",
     "category": "bank",
     "categoryTitle": "Банки",
-    "version": "1.0.0",
-    "search": "craftersy т-банк тинькофф tinkoff tbank",
+    "version": "1.4.1",
+    "search": "craftersy т-банк тинькофф tinkoff tbank Strata",
     "mainIcon": "icons_masked/tbank-Toast.webp",
     "badgeIcon": "icons_masked/tbank-Toast.webp",
-    "manifest": "https://neymean.github.io/ipa_download/plist/tbank.plist",
+    "manifest": "https://neymean.github.io/ipa_download/plist/tbank-308a4d75b02147baa75588763a7271da.plist",
     "fallbackMain": "Т",
-    "fallbackBadge": "C"
+    "fallbackBadge": "C",
+    "updatedAt": 1797621000707,
+    "bundleAliases": [
+      "apps.homepreserves.prohome",
+      "io.lithiclabs.strata"
+    ],
+    "bundleId": "io.lithiclabs.strata",
+    "releaseTag": "T-Bank"
   },
   {
     "slug": "vtb-sirius",
