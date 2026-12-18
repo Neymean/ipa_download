@@ -189,7 +189,7 @@
     "categoryTitle": "Соцсети",
     "version": "1.0.0",
     "search": "МАКС MAX max Teens",
-    "mainIcon": "icons_masked/max-e8248d2128ba4339a774fde2c8b9ae59.webp",
+    "mainIcon": "icon_original/max.webp",
     "badgeIcon": "icons_masked/max-e8248d2128ba4339a774fde2c8b9ae59.webp",
     "manifest": "https://neymean.github.io/ipa_download/plist/max-e8248d2128ba4339a774fde2c8b9ae59.plist",
     "fallbackMain": "МА",
