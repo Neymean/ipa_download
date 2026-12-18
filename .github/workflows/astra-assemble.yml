@@ -34,7 +34,7 @@ jobs:
           if d.get('job')!='queued': raise SystemExit(0)
           def status(state):
               d['job']=state
-              api(draft,{'body':json.dumps(d)})
+              api(draft,{'tag_name':tmp['tag_name'],'draft':True,'body':json.dumps(d)})
           try:
               status('building')
               size=d['bytes']
@@ -61,3 +61,4 @@ jobs:
           except Exception:
               status('failed')
               raise
+
