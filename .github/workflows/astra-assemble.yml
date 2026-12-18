@@ -1,0 +1,63 @@
+name: Astra IPA
+on:
+  repository_dispatch:
+    types: [astra-assemble-v1]
+permissions:
+  contents: write
+concurrency:
+  group: astra-assemble-${{ github.event.client_payload.id }}
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Verify chunks and upload one release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT_ID: ${{ github.event.client_payload.id }}
+        shell: python
+        run: |
+          import os, subprocess, json, hashlib, re, urllib.parse
+          repo=os.environ['GITHUB_REPOSITORY']
+          base='repos/'+repo+'/releases'
+          def api(path, data=None):
+              cmd=['gh','api',path]
+              if data is not None:
+                  cmd+=['-X','PATCH','--input','-']
+              return json.loads(subprocess.check_output(cmd,input=json.dumps(data).encode() if data is not None else None))
+          draft=base+'/'+str(int(os.environ['DRAFT_ID']))
+          tmp=api(draft)
+          d=json.loads(tmp['body'])
+          key=d['key']
+          assert re.fullmatch('[a-f0-9]{32}',key) and tmp['draft'] and tmp['tag_name']=='astra-temp-'+key
+          if d.get('job')!='queued': raise SystemExit(0)
+          def status(state):
+              d['job']=state
+              api(draft,{'body':json.dumps(d)})
+          try:
+              status('building')
+              size=d['bytes']
+              assert 4<=size<=1073741824 and re.fullmatch('[a-z0-9_-]{1,90}',d['slug'])
+              name=d['slug']+'-'+key+'.ipa'
+              assets={a['name']:a for a in tmp['assets']}
+              digest=hashlib.sha256()
+              with open(name,'wb') as out:
+                  for i in range((size+31999999)//32000000):
+                      a=assets['part-'+str(i)]
+                      assert a['size']==min(32000000,size-out.tell()) and a['state']=='uploaded'
+                      data=subprocess.check_output(['gh','api',base+'/assets/'+str(a['id']),'-H','Accept: application/octet-stream'])
+                      assert len(data)==a['size'] and 'sha256:'+hashlib.sha256(data).hexdigest()==a['digest']
+                      digest.update(data)
+                      out.write(data)
+              assert os.path.getsize(name)==size and digest.hexdigest()==d['sha256']
+              dest=api(base+'/'+str(int(d['dest'])))
+              assert dest['tag_name']==d['tag']
+              assert dest['id']!=tmp['id'] or d['tag']=='astra-temp-'+key
+              url='https://uploads.github.com/'+base+'/'+str(dest['id'])+'/assets?name='+name
+              asset=json.loads(subprocess.check_output(['gh','api',url,'-X','POST','-H','Content-Type: application/octet-stream','--input',name]))
+              assert asset['digest']=='sha256:'+d['sha256'] and asset['size']==size and asset['state']=='uploaded'
+              status('ready')
+          except Exception:
+              status('failed')
+              raise
