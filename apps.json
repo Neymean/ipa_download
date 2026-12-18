@@ -184,16 +184,18 @@
   {
     "slug": "max",
     "title": "МАКС",
-    "mask": "MAX",
+    "mask": "Teens",
     "category": "social",
     "categoryTitle": "Соцсети",
-    "version": "26.17.3",
-    "search": "МАКС MAX max",
-    "mainIcon": "icons_masked/max.webp",
-    "badgeIcon": "icons_masked/max.webp",
-    "manifest": "https://neymean.github.io/ipa_download/plist/max.plist",
+    "version": "1.0.0",
+    "search": "МАКС MAX max Teens",
+    "mainIcon": "icons_masked/max-e8248d2128ba4339a774fde2c8b9ae59.webp",
+    "badgeIcon": "icons_masked/max-e8248d2128ba4339a774fde2c8b9ae59.webp",
+    "manifest": "https://neymean.github.io/ipa_download/plist/max-e8248d2128ba4339a774fde2c8b9ae59.plist",
     "fallbackMain": "МА",
-    "fallbackBadge": "MA"
+    "fallbackBadge": "MA",
+    "bundleId": "ru.teens.app",
+    "releaseTag": "Max"
   },
   {
     "slug": "rutube-starship",
