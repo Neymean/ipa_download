@@ -392,5 +392,22 @@
     "manifest": "https://neymean.github.io/ipa_download/plist/MailCloud.plist",
     "fallbackMain": "MО",
     "fallbackBadge": "ПM"
+  },
+  {
+    "slug": "com-getoscil-oscil",
+    "title": "СберЗвук",
+    "mask": "Oscil",
+    "category": "other",
+    "categoryTitle": "Прочее",
+    "search": "СберЗвук Oscil com-getoscil-oscil Oscil",
+    "mainIcon": "icon_original/com-getoscil-oscil-6443354ae3b54845b61a7f891e4349e4.png",
+    "badgeIcon": "icons_masked/com-getoscil-oscil-6443354ae3b54845b61a7f891e4349e4.png",
+    "fallbackMain": "Сб",
+    "fallbackBadge": "Os",
+    "autoMainIcon": "icon_original/com-getoscil-oscil-6443354ae3b54845b61a7f891e4349e4.png",
+    "bundleId": "com.getoscil.oscil",
+    "releaseTag": "com-getoscil-oscil",
+    "version": "1.0",
+    "manifest": "https://neymean.github.io/ipa_download/plist/com-getoscil-oscil-6443354ae3b54845b61a7f891e4349e4.plist"
   }
 ]
