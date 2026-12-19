@@ -2,12 +2,17 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
-<title>Каталог приложений</title>
+<title>AstraStore — каталог приложений</title>
+<meta name="description" content="Каталог AstraStore для iPhone и iPad.">
+<meta name="apple-mobile-web-app-title" content="AstraStore">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./pwa/icon-180.png">
+<link rel="icon" type="image/png" href="./pwa/icon-192.png">
 
 <style>
 :root {
@@ -471,6 +476,7 @@ body.app-not-found .not-found {
     opacity: 0.7;
 }
 </style>
+<link rel="stylesheet" href="./pwa/store.css">
 
 </head>
 
@@ -478,6 +484,10 @@ body.app-not-found .not-found {
 
 <div class="header">
 
+    <div class="brand-bar">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✦</span>AstraStore</a>
+        <button class="pwa-control" id="pwaHelp" type="button" hidden>На экран «Домой»</button>
+    </div>
     <h1 id="pageTitle">Каталог</h1>
     <div class="download-timer" id="downloadTimer">
     <div class="timer-label" id="timerLabel">
@@ -491,12 +501,12 @@ body.app-not-found .not-found {
 
     <div class="search-wrap">
 
-        <span class="search-icon">🔍</span>
+        <span class="search-icon" aria-hidden="true"></span>
 
         <input
             class="search-input"
             id="searchInput"
-            placeholder="Поиск приложения..."
+            placeholder="Название или сборка" aria-label="Поиск приложения"
             type="text"
         >
 
@@ -505,6 +515,7 @@ body.app-not-found .not-found {
 </div>
 
 
+<p id="catalogState" class="catalog-state" role="status" hidden></p>
 <div
     class="cards-list"
     id="appsContainer">
@@ -675,7 +686,7 @@ function renderApps() {
                         <img
                             src="${escapeHtml(app.mainIcon)}"
                             alt="${escapeHtml(app.title)}"
-                            onerror="this.parentElement.textContent='${escapeHtml(app.fallbackMain)}'"
+                            loading="lazy" decoding="async" data-fallback="${escapeHtml(app.fallbackMain)}"
                         >
 
                     </div>
@@ -686,7 +697,7 @@ function renderApps() {
                         <img
                             src="${escapeHtml(app.badgeIcon)}"
                             alt="${escapeHtml(app.mask)}"
-                            onerror="this.parentElement.textContent='${escapeHtml(app.fallbackBadge)}'"
+                            loading="lazy" decoding="async" data-fallback="${escapeHtml(app.fallbackBadge)}"
                         >
 
                     </div>
@@ -708,14 +719,7 @@ function renderApps() {
                         ${categoryName(app.category)}
                     </div>
 
-                    <div
-                        class="share-link"
-                        data-share="${escapeHtml(app.slug)}"
-                    >
-
-                        🔗 Скопировать ссылку
-
-                    </div>
+                    <button type="button" class="share-link" data-share="${escapeHtml(app.slug)}">Скопировать ссылку</button>
 
                 </div>
 
@@ -732,7 +736,7 @@ function renderApps() {
                 target="_self"
             >
 
-                ⬇ Установить
+                Установить
 
             </a>
 
@@ -1441,7 +1445,7 @@ async function loadApps() {
 
         const response =
             await fetch(
-                "./apps.json?v=" + Date.now()
+                "./apps.json", { cache: "no-cache" }
             );
 
 
@@ -1512,5 +1516,11 @@ async function loadApps() {
 loadApps();
 </script>
 
+<dialog class="pwa-dialog" id="pwaDialog" aria-labelledby="pwaTitle">
+  <h2 id="pwaTitle">Добавить AstraStore</h2>
+  <p>Открой сайт в Safari. Нажми «Поделиться», затем «На экран Домой» и «Добавить».</p>
+  <form method="dialog"><button class="pwa-control">Готово</button></form>
+</dialog>
+<script src="./pwa/store.js" defer></script>
 </body>
 </html>

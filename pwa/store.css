@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c0e18;
+  --card-bg: #171b2b;
+  --card-border: #b7c8ff23;
+  --text-main: #f5f4ff;
+  --text-sub: #c1c6da;
+  --text-dim: #abb2cc;
+  --accent-blue: #cbbdff;
+  --badge-bg: #27304a;
+  --badge-text: #e0e5ff;
+}
+body {
+  background:
+    radial-gradient(ellipse at 10% 0%, #23345b 0, transparent 40rem),
+    radial-gradient(ellipse at 110% 45%, #35234f 0, transparent 33rem),
+    var(--bg);
+  isolation: isolate;
+  padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+  padding-bottom: calc(120px + env(safe-area-inset-bottom));
+}
+.header,.cards-list,.direct-actions,.not-found,.catalog-state { max-width: 640px; }
+.header { margin-bottom: 14px; }
+.brand-bar { display:flex; align-items:center; justify-content:space-between; gap:8px; margin: 0 0 20px; }
+.brand { display:inline-flex; gap:10px; align-items:center; color:inherit; font-size:17px; font-weight:750; text-decoration:none; letter-spacing:-.02em; }
+.brand-mark { display:grid; place-items:center; inline-size:36px; block-size:36px; background:#cbbdff; color:#242044; border-radius:12px; font-size:23px; }
+.pwa-control { min-height:44px; padding: 0 12px; border: 1px solid #c9caff41; border-radius:999px; background:#1b223bee; color:#f1eeff; font: inherit; font-size:12px; font-weight:650; }
+.pwa-control[hidden],.catalog-state[hidden] { display:none; }
+.header h1 { font-size:clamp(34px,10vw,54px); line-height:1.04; letter-spacing:-.065em; margin:0 0 16px; text-align:left; }
+.search-input { min-height:50px; border:1px solid #bcc9ff35; border-radius:17px; background:#12192bd9; font-size:16px; padding-left:45px; }
+.search-icon { left:16px; inline-size:14px; block-size:14px; border:2px solid #c5cbdf; border-radius:50%; }
+.search-icon::after { content:""; position:absolute; width:7px; height:2px; left:9px; top:10px; background:#c5cbdf; transform:rotate(45deg); }
+.catalog-state { margin: 0 auto 12px; color:var(--text-sub); font-size:13px; }
+.app-row { border-radius:22px; background:linear-gradient(125deg,#22293eec,#191b2bec); padding:12px; gap:10px; box-shadow:inset 0 1px #ffffff0b; }
+.app-left { gap:11px; }
+.icon-main { outline:1px solid #ffffff20; outline-offset:-1px; }
+.icon-badge { border-color:#191e31; }
+.app-title { line-height:1.18; letter-spacing:-.02em; }
+.app-mask-title { margin-top:3px; }
+.badge { border-radius:999px; background:#2a3451; }
+.share-link { border:0; background:transparent; color:#d5caff; font:inherit; font-size:12px; text-align:left; min-height:32px; }
+.btn-download { min-height:44px; display:inline-flex; align-items:center; justify-content:center; background:#cbbdff; color:#221738; box-shadow:inset 0 1px #fff5; padding:8px 13px; }
+.tabbar-wrap { bottom:calc(10px + env(safe-area-inset-bottom)); padding:0 8px; }
+.tabbar { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:2px; width:min(100%,470px); padding:5px; background:#171d30df; border-color:#bac8ff40; border-radius:25px; box-shadow:0 12px 32px #0006; }
+.tab-btn { min-height:44px; border-radius:19px; padding:0 3px; color:#dadcf0; font-size:clamp(10px,2.7vw,13px); }
+.tab-btn.active { color:#221738; background:#cbbdff; }
+.secondary-btn { min-height:44px; border-radius:999px; }
+.direct-mode .header h1 { font-size:clamp(30px,8vw,42px); }
+.direct-mode .app-row.direct-app { border-color:#cbbdff55; box-shadow:0 0 0 1px #cbbdff22; }
+.direct-mode #catalogState { display:none; }
+.pwa-dialog { width:min(calc(100% - 32px),440px); max-width:none; margin:auto; padding:24px; color:var(--text-main); background:#1a2035; border:1px solid #b5c3f742; border-radius:24px; }
+.pwa-dialog::backdrop { background:#080a14bb; }
+.pwa-dialog p { margin:12px 0 20px; line-height:1.55; color:var(--text-sub); }
+.pwa-dialog .pwa-control { display:block; margin-left:auto; }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:2px solid #e0d5ff; outline-offset:3px; }
+@media(max-width:360px) {
+  .app-row { padding:9px; gap:8px; }
+  .app-left { gap:8px; }
+  .icon-stack,.icon-main { width:46px; height:46px; }
+  .btn-download { padding-inline:10px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { transition:none !important; }
+}
