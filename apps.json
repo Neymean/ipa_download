@@ -37,16 +37,23 @@
   {
     "slug": "sberinvest",
     "title": "СберИнвестиции",
-    "mask": "Сияние",
+    "mask": "Горизонт",
     "category": "bank",
     "categoryTitle": "Банки",
-    "version": "4.3.0",
-    "search": "сбер инвестиции сберинвестиции sber invest sberinvest сияние",
+    "version": "4.6.0",
+    "search": "сбер инвестиции сберинвестиции sber invest sberinvest сияние Горизонт",
     "mainIcon": "icon_original/sberinvest.webp",
-    "badgeIcon": "icons_masked/sberinvest.webp",
-    "manifest": "https://neymean.github.io/ipa_download/plist/sberinvest.plist",
+    "badgeIcon": "icons_masked/sberinvest-85ea77764618480ab662ef5a0d3ef353.png",
+    "manifest": "https://neymean.github.io/ipa_download/plist/sberinvest-85ea77764618480ab662ef5a0d3ef353.plist",
     "fallbackMain": "СИ",
-    "fallbackBadge": "С"
+    "fallbackBadge": "С",
+    "updatedAt": 1797680987309,
+    "bundleAliases": [
+      "am.solar.app",
+      "am.solidapp"
+    ],
+    "bundleId": "am.solidapp",
+    "releaseTag": "sberinvest"
   },
   {
     "slug": "potok",
