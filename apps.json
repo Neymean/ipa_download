@@ -192,16 +192,23 @@
   {
     "slug": "anero",
     "title": "Авито",
-    "mask": "Anero",
+    "mask": "PatrolKit",
     "category": "shop",
     "categoryTitle": "Магазины",
-    "version": "230.1",
-    "search": "Авито Anero anero",
+    "version": "234.0",
+    "search": "Авито Anero anero PatrolKit",
     "mainIcon": "icons_masked/Anero.webp",
-    "badgeIcon": "icons_masked/Anero.webp",
-    "manifest": "https://neymean.github.io/ipa_download/plist/Anero.plist",
+    "badgeIcon": "icons_masked/anero-b22d63055b07481fa54f9d5c9995de43.png",
+    "manifest": "https://neymean.github.io/ipa_download/plist/anero-b22d63055b07481fa54f9d5c9995de43.plist",
     "fallbackMain": "АВ",
-    "fallbackBadge": "AN"
+    "fallbackBadge": "AN",
+    "updatedAt": 1797681864881,
+    "bundleAliases": [
+      "online.anero.app",
+      "ru.patrolkit"
+    ],
+    "bundleId": "ru.patrolkit",
+    "releaseTag": "avito"
   },
   {
     "slug": "max",
