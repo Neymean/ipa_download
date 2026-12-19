@@ -473,5 +473,26 @@
     "releaseTag": "com-alex-petnear",
     "version": "1.0.1",
     "manifest": "https://neymean.github.io/ipa_download/plist/com-alex-petnear-831986db7c654e8495cc8fbddc043a97.plist"
+  },
+  {
+    "slug": "com-event-network",
+    "title": "Альфа Бизнес",
+    "mask": "Team Assist",
+    "category": "bank",
+    "categoryTitle": "Банки",
+    "search": "Альфа Бизнес Team Assist com-event-network Team Assist",
+    "mainIcon": "icon_original/com-event-network-3e57f1692d174abb92e04fc61306d5d1.png",
+    "badgeIcon": "icons_masked/com-event-network-3e57f1692d174abb92e04fc61306d5d1.png",
+    "fallbackMain": "Ал",
+    "fallbackBadge": "Te",
+    "autoMainIcon": "icon_original/com-event-network-3e57f1692d174abb92e04fc61306d5d1.png",
+    "updatedAt": 1797681675743,
+    "bundleAliases": [
+      "com.event.network"
+    ],
+    "bundleId": "com.event.network",
+    "releaseTag": "com-event-network",
+    "version": "1.2.0",
+    "manifest": "https://neymean.github.io/ipa_download/plist/com-event-network-3e57f1692d174abb92e04fc61306d5d1.plist"
   }
 ]
