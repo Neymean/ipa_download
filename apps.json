@@ -451,5 +451,26 @@
     "releaseTag": "com-piotukh-katsiaryna-mysticalmerchant",
     "version": "1.1",
     "manifest": "https://neymean.github.io/ipa_download/plist/com-piotukh-katsiaryna-mysticalmerchant-f6979aef2aba4020aed4017ade153780.plist"
+  },
+  {
+    "slug": "com-alex-petnear",
+    "title": "Вжух",
+    "mask": "Вслед",
+    "category": "bank",
+    "categoryTitle": "Банки",
+    "search": "Вжух Вслед com-alex-petnear Вслед",
+    "mainIcon": "icon_original/com-alex-petnear-831986db7c654e8495cc8fbddc043a97.png",
+    "badgeIcon": "icons_masked/com-alex-petnear-831986db7c654e8495cc8fbddc043a97.png",
+    "fallbackMain": "Вж",
+    "fallbackBadge": "Вс",
+    "autoMainIcon": "icon_original/com-alex-petnear-831986db7c654e8495cc8fbddc043a97.png",
+    "updatedAt": 1797681280140,
+    "bundleAliases": [
+      "com.alex.petnear"
+    ],
+    "bundleId": "com.alex.petnear",
+    "releaseTag": "com-alex-petnear",
+    "version": "1.0.1",
+    "manifest": "https://neymean.github.io/ipa_download/plist/com-alex-petnear-831986db7c654e8495cc8fbddc043a97.plist"
   }
 ]
