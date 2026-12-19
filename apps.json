@@ -430,5 +430,26 @@
     "releaseTag": "com-getoscil-oscil",
     "version": "1.0",
     "manifest": "https://neymean.github.io/ipa_download/plist/com-getoscil-oscil-6443354ae3b54845b61a7f891e4349e4.plist"
+  },
+  {
+    "slug": "com-piotukh-katsiaryna-mysticalmerchant",
+    "title": "Т-Бизнес",
+    "mask": "MysticalMerchant",
+    "category": "bank",
+    "categoryTitle": "Банки",
+    "search": "Т-Бизнес MysticalMerchant com-piotukh-katsiaryna-mysticalmerchant MysticalMerchant",
+    "mainIcon": "icon_original/com-piotukh-katsiaryna-mysticalmerchant-f6979aef2aba4020aed4017ade153780.png",
+    "badgeIcon": "icons_masked/com-piotukh-katsiaryna-mysticalmerchant-f6979aef2aba4020aed4017ade153780.png",
+    "fallbackMain": "Т-",
+    "fallbackBadge": "My",
+    "autoMainIcon": "icon_original/com-piotukh-katsiaryna-mysticalmerchant-f6979aef2aba4020aed4017ade153780.png",
+    "updatedAt": 1797681176518,
+    "bundleAliases": [
+      "com.piotukh.katsiaryna.mysticalMerchant"
+    ],
+    "bundleId": "com.piotukh.katsiaryna.mysticalMerchant",
+    "releaseTag": "com-piotukh-katsiaryna-mysticalmerchant",
+    "version": "1.1",
+    "manifest": "https://neymean.github.io/ipa_download/plist/com-piotukh-katsiaryna-mysticalmerchant-f6979aef2aba4020aed4017ade153780.plist"
   }
 ]
