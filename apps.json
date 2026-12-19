@@ -2,22 +2,23 @@
   {
     "slug": "alphabank-holder",
     "title": "Альфа-банк",
-    "mask": "Arena",
+    "mask": "Life Compass",
     "category": "bank",
     "categoryTitle": "Банки",
-    "version": "1.2.0",
-    "search": "Альфа-банк А-Ключ alphabank-holder Arena",
+    "version": "3.0",
+    "search": "Альфа-банк А-Ключ alphabank-holder Arena Life Compass",
     "mainIcon": "icons_masked/Kluch.webp",
-    "badgeIcon": "icons_masked/alphabank-holder-db08abd81c5b42dea6015b85cddacbb7.png",
-    "manifest": "https://neymean.github.io/ipa_download/plist/alphabank-holder-db08abd81c5b42dea6015b85cddacbb7.plist",
+    "badgeIcon": "icons_masked/alphabank-holder-13df9038eab04cacbff5c40e490f1948.png",
+    "manifest": "https://neymean.github.io/ipa_download/plist/alphabank-holder-13df9038eab04cacbff5c40e490f1948.plist",
     "fallbackMain": "А",
     "fallbackBadge": "К",
-    "updatedAt": 1797621272837,
+    "updatedAt": 1797681446944,
     "bundleAliases": [
       "com.kluchapp.prod",
-      "com.aarena.app"
+      "com.aarena.app",
+      "com.spiro.lifecompass"
     ],
-    "bundleId": "com.aarena.app",
+    "bundleId": "com.spiro.lifecompass",
     "releaseTag": "AlfaBank"
   },
   {
